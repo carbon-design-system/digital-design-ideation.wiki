@@ -1,14 +1,54 @@
-# Elements
+These are some of the commonly used terms in design and development.
 
-# Components
+## IBM Design Language, commonly IDL
+The core philosophies, guiding principles, and the foundation for IBM Design. Comprises the ethos layer and the element layer. For more information, visit [IBM Design Language site](https://www.ibm.com/design/language).
 
-# Patterns
+## Carbon
+Carbon is IBM’s open-source design system for products and experiences. With the IBM Design Language as its foundation, the system consists of working code, design tools and resources, human interface guidelines, and a vibrant community of contributors. For more information, visit [Carbon Design System site](https://www.carbondesignsystem.com/)
 
-# IDL
+## IBM.com Library
+This is a collection of components, guidelines, and tools specifically designed and built on for IBM.com.
 
-# Carbon
+## Expressive Theme
+This is a flavor of Carbon Design System, optimized for web experiences focusing on reading and learning experiences, as opposed to the product experiences that the original Carbon Design System is optimized for. The main differences include larger type scales, larger components, and larger icons.
 
-# IBM.com Library
+## DDS
 
-# DDS
+## Elements
+Items that form the structural and stylistic foundation of IBM's design, as an expression of the IBM Design ethos. The elements are used for all media and channels including digital, print, and broadcasting. Elements are listed on the [IBM Design Language site](https://www.ibm.com/design/language/)
+
+##### Examples of elements
+Typography, color, grid system, branding, iconography, illustration, photography, motion, etc.
+
+##### Examples of what are not elements
+Button, lead space, templates, banner
+
+## Components (also UI components)
+Components are key building blocks of the design system, designed and coded to solve a specific user interaction problem in digital environments. Components do not address common user flows and scenarios which are complex and universal. There are other groups of components. such as layout components and functional components. Refer to the later sections on this page.
+
+##### Examples of components
+Button, accordion, bread crumbs, input field
+
+##### Examples of what are not components
+Page templates, color palette
+
+## Carbon components (also core components)
+Components that are part of the Carbon Design System, which serves all digital experiences including products and web. These components are listed on the [Carbon Design System site](https://www.carbondesignsystem.com/components/overview)
+
+## IBM.com components
+Components that are built and maintained by the Digital Design System team. These components are built on Carbon and are used on IBM.com. Includes IBM.com specific components including masthead, footer, and locale selector.
+
+## Layout components (formerly layout patterns)
+Layout components are more complex building blocks of pages. These incorporate the concept of layout and address well defined user intents or goals.
+
+## Functional compoments
+Functional components are non-UI components that usually perform actions behind the scenes.
+
+## Services
+
+## Patterns
+
+## Layout patterns
+
+
 
