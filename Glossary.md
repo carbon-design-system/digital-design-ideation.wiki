@@ -7,12 +7,13 @@ The core philosophies, guiding principles, and the foundation for IBM Design. Co
 Carbon is IBM’s open-source design system for products and experiences. With the IBM Design Language as its foundation, the system consists of working code, design tools and resources, human interface guidelines, and a vibrant community of contributors. For more information, visit [Carbon Design System site](https://www.carbondesignsystem.com/)
 
 ## IBM.com Library
-This is a collection of components, guidelines, and tools specifically designed and built on for IBM.com.
+This is a collection of components, guidelines, and tools specifically designed and built on for IBM.com. For details, visit [IBM.com Library site](https://ibm-dotcom-library.mybluemix.net/)
 
 ## Expressive Theme
 This is a flavor of Carbon Design System, optimized for web experiences focusing on reading and learning experiences, as opposed to the product experiences that the original Carbon Design System is optimized for. The main differences include larger type scales, larger components, and larger icons.
 
-## DDS
+## Digital Design System squad
+This is the team that is responsible for the design, development, distribution, and adoption of the IBM.com Library.
 
 ## Elements
 Items that form the structural and stylistic foundation of IBM's design, as an expression of the IBM Design ethos. The elements are used for all media and channels including digital, print, and broadcasting. Elements are listed on the [IBM Design Language site](https://www.ibm.com/design/language/)
@@ -45,10 +46,11 @@ Layout components are more complex building blocks of pages. These incorporate t
 Functional components are non-UI components that usually perform actions behind the scenes.
 
 ## Services
+- Coming soon -
 
 ## Patterns
+- Coming soon -
 
 ## Layout patterns
-
-
+- Coming soon -
 
