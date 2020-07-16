@@ -3,7 +3,7 @@ These are some of the commonly used terms in design and development.
 ## IBM Design Language, commonly IDL
 The core philosophies, guiding principles, and the foundation for IBM Design. Comprises the ethos layer and the element layer. For more information, visit [IBM Design Language site](https://www.ibm.com/design/language).
 
-## Carbon
+## Carbon Design System, commonly Carbon
 Carbon is IBM’s open-source design system for products and experiences. With the IBM Design Language as its foundation, the system consists of working code, design tools and resources, human interface guidelines, and a vibrant community of contributors. For more information, visit [Carbon Design System site](https://www.carbondesignsystem.com/)
 
 ## IBM.com Library
