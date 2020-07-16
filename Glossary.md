@@ -45,12 +45,11 @@ Layout components are more complex building blocks of pages. These incorporate t
 ## Functional compoments
 Functional components are non-UI components that usually perform actions behind the scenes.
 
-## Services
-- Coming soon -
-
 ## Patterns
-- Coming soon -
+Patterns are best practice solutions for how a user achieves a goal. They show reusable combinations of components and templates that address common user objectives with sequences and flows. There are different types of patterns such as work-flow patterns, UI patterns, layout patterns. For an overview, visit [Carbon Design System patterns overview page](https://www.carbondesignsystem.com/patterns/overview).
 
 ## Layout patterns
 - Coming soon -
 
+## Services
+- Coming soon -
